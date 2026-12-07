@@ -61,6 +61,10 @@ Subproject owners are responsible for activities surrounding the development and
 
 Subproject owners may be responsible for one or many repositories.
 
+A subproject's owners are the people listed in the `OWNERS.md` file of the subproject's repository. Some subprojects also list maintainers in a `MAINTAINERS.md` file; those maintainers are not counted as owners for the votes described in this section. Where this section calls for a vote of the existing owners, the [super-majority][super-majority] (two-thirds) is calculated from the owners listed in `OWNERS.md`.
+
+Subproject maintainer nominations, including entries added to a `MAINTAINERS.md` file, follow the same process as subproject owner nominations.
+
 Subproject owners do not need to be software developers. No explicit role is placed upon them and they can be anyone appropriate for the work being produced. For example, if a repository is for documentation it would be appropriate for owners to be technical writers.
 
 Changes to owners use the following:
